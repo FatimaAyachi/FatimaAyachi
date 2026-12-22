@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220" role="img" aria-label="Animated robot introducing Fatima's work">
+<style>
+.f{animation:float 3s ease-in-out infinite}
+.e{animation:blink 4s infinite;transform-origin:130px 92px}
+.a{animation:wave 1.6s ease-in-out infinite;transform-origin:178px 140px}
+.p{animation:pulse 1.2s ease-in-out infinite}
+.m{opacity:0;animation:msg 12s infinite}
+.d{stroke-dasharray:8 8;animation:flow 1s linear infinite}
+text{font-family:Consolas,Menlo,monospace;fill:#e6edf3}
+@keyframes float{50%{transform:translateY(-8px)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+@keyframes wave{50%{transform:rotate(-25deg)}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes msg{0%{opacity:0}3%,22%{opacity:1}25%,100%{opacity:0}}
+@keyframes flow{to{stroke-dashoffset:-16}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.first{opacity:1}}
+</style>
+<rect width="800" height="220" rx="16" fill="#0d1117"/>
+<g class="f">
+<line x1="130" y1="55" x2="130" y2="38" stroke="#58a6ff" stroke-width="4"/>
+<circle class="p" cx="130" cy="33" r="7" fill="#3fb950"/>
+<rect x="85" y="55" width="90" height="70" rx="20" fill="#2f81f7"/>
+<rect x="96" y="70" width="68" height="44" rx="12" fill="#0d1117"/>
+<g class="e" fill="#7ee7ff"><circle cx="115" cy="90" r="7"/><circle cx="145" cy="90" r="7"/></g>
+<path d="M118 103q12 8 24 0" stroke="#7ee7ff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="95" y="132" width="70" height="50" rx="14" fill="#1f6feb"/>
+<circle class="p" cx="130" cy="156" r="9" fill="#7ee7ff"/>
+<rect x="68" y="138" width="18" height="38" rx="9" fill="#2f81f7"/>
+<rect class="a" x="170" y="134" width="44" height="16" rx="8" fill="#2f81f7"/>
+</g>
+<ellipse cx="130" cy="200" rx="45" ry="6" fill="#21262d"/>
+<line class="d" x1="222" y1="110" x2="265" y2="110" stroke="#58a6ff" stroke-width="3"/>
+<rect x="270" y="55" width="500" height="110" rx="14" fill="#161b22" stroke="#30363d"/>
+<g font-size="19">
+<g class="m first"><text x="295" y="100">Hi! I'm Fatima's README bot.</text><text x="295" y="132">She is into Data and AI Engineering.</text></g>
+<g class="m" style="animation-delay:3s"><text x="295" y="100">Pipelines: NiFi, HDFS, Spark,</text><text x="295" y="132">Hive and Airflow.</text></g>
+<g class="m" style="animation-delay:6s"><text x="295" y="100">NEXUS AI: ask questions across</text><text x="295" y="132">multiple research documents.</text></g>
+<g class="m" style="animation-delay:9s"><text x="295" y="100">Scroll down to explore</text><text x="295" y="132">her projects.</text></g>
+</g>
+</svg>
