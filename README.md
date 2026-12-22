@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Fatima%20Ouzlayehchi&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="Fatima Ouzlayehchi"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Fatima%20Oulad%20El%20Ayachi&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="Fatima Ouzlayehchi"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Data+Engineer;AI+Engineering+%7C+MLOps;Building+Scalable+Data+Pipelines;Exploring+RAG+%26+LLM+Applications" alt="Typing animation"/>
 
