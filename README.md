@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Data+Engineer;AI+Engineering+%7C+MLOps;Building+Scalable+Data+Pipelines;Exploring+RAG+%26+LLM+Applications" alt="Typing animation"/>
 
-**🎓 Master's Student in Data Science and Intelligent Systems (SID)**
+**🎓 Master's Student in Data Science and Engineering (SID)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](YOUR_LINKEDIN_URL)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FatimaAyachi)
