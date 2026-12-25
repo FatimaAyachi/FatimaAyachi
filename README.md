@@ -1,144 +1,264 @@
-# FATIMA OULAD EL AYACHI
+<!--
+  FATIMA OULAD EL AYACHI
+  GitHub Profile README
+  Design: Midnight / Systems Architecture
+-->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:172554,100:164e63&height=180&section=header&text=ENGINEERING%20INTELLIGENCE&fontSize=34&fontColor=ffffff&fontAlignY=45&desc=DATA%20%7C%20AI%20%7C%20SYSTEMS&descSize=14&descAlignY=70" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:050816,45:101B35,100:172554&text=FATIMA%20OULAD%20EL%20AYACHI&fontSize=36&fontColor=E2F3FF&fontAlignY=42&desc=DATA%20ENGINEERING%20%2F%20AI%20ENGINEERING%20%2F%20MLOPS&descSize=13&descColor=67E8F9&descAlignY=62" />
 
-### Turning Data Into Systems. Turning Ideas Into Intelligence.
+<br/>
 
-**Data Engineering · AI Engineering · MLOps**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=650&lines=Designing+data-intensive+systems.;Engineering+intelligent+applications.;Exploring+the+intersection+of+Data+%26+AI.;From+raw+data+to+meaningful+systems." />
 
-[LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](https://github.com/FatimaAyachi)
+<br/>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=67E8F9"/>
+</a>
+<a href="https://github.com/FatimaAyachi">
+<img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+## `01` — WHO I AM
+
+I am a Master's student in **Sciences et Ingénierie des Données (SID)**, focused on the engineering foundations of modern data and intelligent systems.
+
+I enjoy transforming complex technical concepts into practical implementations — from distributed data pipelines to AI-powered applications.
+
+My approach combines:
+
+- Systems thinking
+- Hands-on engineering
+- Technical research
+- Continuous experimentation
+
+</td>
+<td width="40%" valign="top">
+
+## `CURRENT STATUS`
+
+```yaml
+education:
+  degree: Master's
+  field: Data Engineering
+
+interests:
+  - Data Infrastructure
+  - AI Engineering
+  - MLOps
+  - Cloud Computing
+
+mindset: Build & Understand
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+## `02` — ENGINEERING DOMAINS
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### ◈ DATA SYSTEMS
+
+Designing reliable data workflows and understanding distributed processing.
+
+`ETL / ELT`
+
+`Batch Processing`
+
+`Data Warehousing`
+
+`Distributed Systems`
+
+</td>
+<td width="33%" valign="top">
+
+### ◈ INTELLIGENT SYSTEMS
+
+Building applications that connect language models, retrieval systems and real-world data.
+
+`RAG`
+
+`LLM Applications`
+
+`Semantic Search`
+
+`Machine Learning`
+
+</td>
+<td width="33%" valign="top">
+
+### ◈ SYSTEM OPERATIONS
+
+Exploring the infrastructure required to deploy and maintain reliable applications.
+
+`Docker`
+
+`Linux`
+
+`Cloud`
+
+`MLOps`
+
+</td>
+</tr>
+</table>
+
+---
+
+## `03` — SELECTED ENGINEERING PROJECTS
+
+### 01 / BIG DATA BATCH PIPELINE
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:22D3EE,100:6366F1"/>
+
+**E-commerce Data Processing & Analytics**
+
+An end-to-end batch architecture designed to ingest, process, store and analyze large-scale e-commerce datasets.
+
+**Architecture**
+
+```text
+CSV / JSON / REST API
+        |
+    Apache NiFi
+        |
+    HDFS (RAW)
+        |
+  Apache Spark
+        |
+ HDFS (PARQUET)
+        |
+    Apache Hive
+        |
+  SQL Analytics
+```
+
+**Orchestration:** Apache Airflow
+
+**Engineering highlights**
+- Multi-source data ingestion.
+- Distributed storage using HDFS.
+- Data cleaning and transformation with PySpark.
+- Broadcast joins with dimension tables.
+- Parquet storage optimization.
+- Hive analytical tables and SQL queries.
+- Airflow DAG orchestration.
+
+<sub>Pipeline type: Batch processing. NiFi ingestion is manual and independent of the Airflow DAG.</sub>
+
+---
+
+### 02 / NEXUS AI
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B5CF6,100:22D3EE"/>
+
+**Multi-Document Research Assistant**
+
+A Retrieval-Augmented Generation application designed to make information inside multiple PDF documents searchable and accessible.
+
+**Core components**
+
+- Document processing and chunking.
+- Semantic embeddings and vector retrieval.
+- ChromaDB vector storage.
+- CrossEncoder reranking.
+- Context-aware LLM responses.
+- Streamlit application interface.
+
+**Stack:** Python · Streamlit · ChromaDB · Sentence Transformers · CrossEncoder · Groq
+
+---
+
+### 03 / FIRE-RISK-MOROCCO
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F97316,100:DC2626"/>
+
+**Geospatial Environmental Data Analysis**
+
+A project exploring wildfire activity patterns in Morocco using satellite-based fire observations.
+
+- VIIRS / FIRMS data.
+- Spatial data processing.
+- Geographic grid analysis.
+- Clustering and environmental analysis.
+
+**Stack:** Python · Pandas · Scikit-learn · Geospatial Analysis
+
+---
+
+## `04` — TECHNOLOGY MATRIX
+
+<div align="center">
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,sql,bash&theme=dark"/>
+
+**DATA ENGINEERING**
+
+<img src="https://skillicons.dev/icons?i=apache,spark,docker,linux,postgres&theme=dark"/>
+
+**AI / DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,git,github,vscode&theme=dark"/>
+
+</div>
+
+<sub>Additional tools: Apache Hadoop · HDFS · Hive · NiFi · Airflow · ChromaDB · Sentence Transformers · Streamlit · Oracle · ODI</sub>
+
+---
+
+## `05` — GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=FatimaAyachi&show_icons=true&hide_border=true&bg_color=050816&title_color=67E8F9&icon_color=818CF8&text_color=CBD5E1"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FatimaAyachi&layout=compact&hide_border=true&bg_color=050816&title_color=67E8F9&text_color=CBD5E1"/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=FatimaAyachi&hide_border=true&background=050816&ring=67E8F9&fire=818CF8&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=94A3B8"/>
 
 </div>
 
 ---
 
-## 01 / THE ENGINEER
-
-I'm a Master's student in **Sciences et Ingénierie des Données (SID)**, interested in the engineering behind intelligent systems.
-
-My focus is on designing reliable data pipelines, building AI-powered applications, and understanding how modern data infrastructure supports intelligent products.
-
-I enjoy working at the intersection of:
-
-- **Data Engineering** — building and orchestrating data pipelines.
-- **AI Engineering** — developing practical applications powered by AI.
-- **MLOps & Cloud** — exploring scalable and reproducible systems.
-
----
-
-## 02 / CURRENT FOCUS
-
-| Domain | What I'm exploring |
-|---|---|
-| Data Engineering | Batch processing, distributed systems, data architecture |
-| AI Engineering | RAG, LLM applications, semantic search |
-| MLOps | Model deployment, automation, reproducibility |
-| Cloud | Infrastructure and scalable computing |
-
----
-
-## 03 / SELECTED WORK
-
-### 01 — BIG DATA / E-COMMERCE PIPELINE
-
-**From raw data to analytical insights.**
-
-An end-to-end batch pipeline processing multi-source e-commerce data.
-
-`Apache NiFi` `HDFS` `Spark` `Hive` `Airflow` `Docker`
-
-- Multi-source ingestion: CSV, JSON and REST API.
-- Distributed storage with HDFS.
-- Transformation and cleaning with PySpark.
-- Parquet storage and Hive analytical tables.
-- Workflow orchestration with Apache Airflow.
-
-### 02 — NEXUS AI / RESEARCH ASSISTANT
-
-**Making document knowledge searchable and accessible.**
-
-A multi-document RAG application that helps users retrieve information and ask questions across PDF documents.
-
-`Python` `Streamlit` `ChromaDB` `Sentence Transformers` `Groq`
-
-- Semantic document retrieval.
-- Context-aware question answering.
-- Reranking with CrossEncoder.
-- Evidence-oriented research assistance.
-
-### 03 — FIRE RISK MOROCCO / GEOSPATIAL DATA
-
-**Exploring environmental data through spatial analysis.**
-
-A geospatial project studying wildfire activity and risk patterns in Morocco using satellite-based fire observations.
-
-`Python` `VIIRS` `FIRMS` `Scikit-learn` `Geospatial Analysis`
-
----
-
-## 04 / TECHNOLOGY LANDSCAPE
-
-**Languages & Data**
-
-Python · SQL · Pandas · PySpark
-
-**Data Infrastructure**
-
-Apache Spark · Hadoop · HDFS · Hive · Apache NiFi · Airflow
-
-**AI & Machine Learning**
-
-RAG · LLMs · ChromaDB · Sentence Transformers · Scikit-learn
-
-**Engineering Tools**
-
-Docker · Git · GitHub · Linux · Streamlit
-
----
-
-## 05 / ENGINEERING MINDSET
+## `06` — BEYOND THE CODE
 
 ```python
-class EngineeringMindset:
-    principles = [
-        "Understand the system",
-        "Build with purpose",
-        "Measure before optimizing",
-        "Learn through implementation",
-        "Keep improving"
-    ]
+class Fatima:
+    direction = "Engineering intelligent systems"
 
-    direction = [
-        "Data Engineering",
-        "AI Engineering",
-        "MLOps"
+    principles = [
+        "Understand before implementing",
+        "Build before claiming",
+        "Measure before optimizing",
+        "Research continuously",
+        "Engineer for reliability"
     ]
 ```
 
----
-
-## 06 / GITHUB ACTIVITY
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=FatimaAyachi&show_icons=true&theme=transparent&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1" />
+<br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FatimaAyachi&layout=compact&theme=transparent&hide_border=true&title_color=38bdf8&text_color=cbd5e1" />
+**NOT JUST USING TECHNOLOGY. UNDERSTANDING HOW TO ENGINEER IT.**
 
-<img src="https://streak-stats.demolab.com?user=FatimaAyachi&theme=transparent&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" />
-
-</div>
-
----
-
-<div align="center">
-
-### BUILD · EXPERIMENT · ENGINEER
-
-*The goal is not just to use technology, but to understand and engineer what makes it work.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164e63,50:172554,100:09090b&height=100&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,55:101B35,100:050816&height=110&section=footer"/>
 
 </div>
