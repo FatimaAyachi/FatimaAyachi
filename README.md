@@ -14,7 +14,7 @@
 
 <br/>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="www.linkedin.com/in/fatima-o-4bb58b39b">
 <img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=67E8F9"/>
 </a>
 <a href="https://github.com/FatimaAyachi">
