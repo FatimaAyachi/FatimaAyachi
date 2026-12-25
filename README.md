@@ -1,249 +1,141 @@
-<!--
-  FATIMA OULAD EL AYACHI
-  GitHub Profile README
-  Design: Midnight / Systems Architecture
--->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:050816,45:101B35,100:172554&text=FATIMA%20OULAD%20EL%20AYACHI&fontSize=36&fontColor=E2F3FF&fontAlignY=42&desc=DATA%20ENGINEERING%20%2F%20AI%20ENGINEERING%20%2F%20MLOPS&descSize=13&descColor=67E8F9&descAlignY=62" />
+# FATIMA OULAD EL AYACHI
 
-<br/>
+### DATA ENGINEERING · AI ENGINEERING · MLOps
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=650&lines=Designing+data-intensive+systems.;Engineering+intelligent+applications.;Exploring+the+intersection+of+Data+%26+AI.;From+raw+data+to+meaningful+systems." />
+**Engineering data systems. Building intelligent applications.**
 
-<br/>
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=67E8F9"/>
-</a>
-<a href="https://github.com/FatimaAyachi">
-<img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[LinkedIn](YOUR_LINKEDIN_URL) · [GitHub](https://github.com/FatimaAyachi)
 
 </div>
 
-<br/>
-
-<table>
-<tr>
-<td width="60%" valign="top">
-
-## `01` — WHO I AM
-
-I am a Master's student in **Sciences et Ingénierie des Données (SID)**, focused on the engineering foundations of modern data and intelligent systems.
-
-I enjoy transforming complex technical concepts into practical implementations — from distributed data pipelines to AI-powered applications.
-
-My approach combines:
-
-- Systems thinking
-- Hands-on engineering
-- Technical research
-- Continuous experimentation
-
-</td>
-<td width="40%" valign="top">
-
-## `CURRENT STATUS`
-
-```yaml
-education:
-  degree: Master's
-  field: Data Engineering
-
-interests:
-  - Data Infrastructure
-  - AI Engineering
-  - MLOps
-  - Cloud Computing
-
-mindset: Build & Understand
-```
-
-</td>
-</tr>
-</table>
-
 ---
 
-## `02` — ENGINEERING DOMAINS
+## 01. About
 
-<table>
-<tr>
-<td width="33%" valign="top">
+Master's student in **Sciences et Ingénierie des Données (SID)**, interested in the engineering foundations of modern data systems and intelligent applications.
 
-### ◈ DATA SYSTEMS
+My interests focus on:
 
-Designing reliable data workflows and understanding distributed processing.
+- Designing and developing data pipelines.
+- Distributed data processing and data warehousing.
+- Building AI-powered applications.
+- Exploring cloud infrastructure and MLOps.
+- Technical research and practical experimentation.
 
-`ETL / ELT`
+## 02. Engineering Focus
 
-`Batch Processing`
+| Domain | Areas of interest |
+|---|---|
+| Data Engineering | ETL, Batch Processing, Data Warehousing |
+| Big Data | Distributed Systems, Hadoop, Spark |
+| AI Engineering | RAG, LLM Applications, Semantic Search |
+| MLOps & Cloud | Docker, Linux, Deployment, Automation |
 
-`Data Warehousing`
+## 03. Selected Projects
 
-`Distributed Systems`
+### 01 — Big Data Batch E-Commerce Pipeline
 
-</td>
-<td width="33%" valign="top">
+**From raw data to analytical insights.**
 
-### ◈ INTELLIGENT SYSTEMS
+An end-to-end batch pipeline for ingesting, processing, storing and analyzing e-commerce data.
 
-Building applications that connect language models, retrieval systems and real-world data.
+**Technologies**
 
-`RAG`
+`Apache NiFi` `HDFS` `Apache Spark` `PySpark` `Apache Hive` `Apache Airflow` `Docker`
 
-`LLM Applications`
-
-`Semantic Search`
-
-`Machine Learning`
-
-</td>
-<td width="33%" valign="top">
-
-### ◈ SYSTEM OPERATIONS
-
-Exploring the infrastructure required to deploy and maintain reliable applications.
-
-`Docker`
-
-`Linux`
-
-`Cloud`
-
-`MLOps`
-
-</td>
-</tr>
-</table>
-
----
-
-## `03` — SELECTED ENGINEERING PROJECTS
-
-### 01 / BIG DATA BATCH PIPELINE
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:22D3EE,100:6366F1"/>
-
-**E-commerce Data Processing & Analytics**
-
-An end-to-end batch architecture designed to ingest, process, store and analyze large-scale e-commerce datasets.
+**Engineering highlights**
+- Multi-source ingestion using CSV, JSON and REST API.
+- Distributed data storage with HDFS.
+- Data cleaning and transformation using PySpark.
+- Broadcast joins with dimension tables.
+- Parquet storage optimization.
+- Hive external tables and analytical SQL queries.
+- Airflow orchestration through a five-task DAG.
 
 **Architecture**
 
-```text
-CSV / JSON / REST API
-        |
-    Apache NiFi
-        |
-    HDFS (RAW)
-        |
-  Apache Spark
-        |
- HDFS (PARQUET)
-        |
-    Apache Hive
-        |
-  SQL Analytics
+```mermaid
+flowchart TD
+    A["CSV / JSON / REST API"] --> B["Apache NiFi"]
+    B --> C["HDFS - Raw"]
+    C --> D["Apache Spark / PySpark"]
+    D --> E["HDFS - Processed / Parquet"]
+    E --> F["Apache Hive"]
+    G["Apache Airflow"] -. "Orchestration" .-> D
+    G -.-> E
+    G -.-> F
 ```
 
-**Orchestration:** Apache Airflow
+*Note: NiFi ingestion is performed manually and independently of the Airflow DAG.*
 
-**Engineering highlights**
-- Multi-source data ingestion.
-- Distributed storage using HDFS.
-- Data cleaning and transformation with PySpark.
-- Broadcast joins with dimension tables.
-- Parquet storage optimization.
-- Hive analytical tables and SQL queries.
-- Airflow DAG orchestration.
-
-<sub>Pipeline type: Batch processing. NiFi ingestion is manual and independent of the Airflow DAG.</sub>
-
----
-
-### 02 / NEXUS AI
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B5CF6,100:22D3EE"/>
+### 02 — NEXUS AI
 
 **Multi-Document Research Assistant**
 
-A Retrieval-Augmented Generation application designed to make information inside multiple PDF documents searchable and accessible.
+A Retrieval-Augmented Generation (RAG) application designed to help users search and retrieve information from multiple PDF documents.
 
-**Core components**
+**Technologies**
 
-- Document processing and chunking.
+`Python` `Streamlit` `ChromaDB` `Sentence Transformers` `CrossEncoder` `Groq`
+
+**Key components**
+- PDF document processing and chunking.
 - Semantic embeddings and vector retrieval.
 - ChromaDB vector storage.
 - CrossEncoder reranking.
-- Context-aware LLM responses.
-- Streamlit application interface.
+- Context-aware question answering.
 
-**Stack:** Python · Streamlit · ChromaDB · Sentence Transformers · CrossEncoder · Groq
-
----
-
-### 03 / FIRE-RISK-MOROCCO
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F97316,100:DC2626"/>
+### 03 — FIRE-RISK-MOROCCO
 
 **Geospatial Environmental Data Analysis**
 
-A project exploring wildfire activity patterns in Morocco using satellite-based fire observations.
+A geospatial project exploring wildfire activity patterns in Morocco using satellite-based fire observations.
 
-- VIIRS / FIRMS data.
-- Spatial data processing.
-- Geographic grid analysis.
-- Clustering and environmental analysis.
+**Technologies**
 
-**Stack:** Python · Pandas · Scikit-learn · Geospatial Analysis
+`Python` `Pandas` `Scikit-learn` `VIIRS` `NASA FIRMS`
 
----
+**Focus**
+- Satellite fire data processing.
+- Spatial grid analysis.
+- Clustering and environmental data exploration.
 
-## `04` — TECHNOLOGY MATRIX
+## 04. Technology Stack
 
-<div align="center">
+**Programming & Data**
 
-**LANGUAGES**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,sql,bash&theme=dark"/>
+**Big Data & Data Engineering**
 
-**DATA ENGINEERING**
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
+![Hive](https://img.shields.io/badge/Apache_Hive-FDEE21?style=flat-square&logo=apachehive&logoColor=black)
+![NiFi](https://img.shields.io/badge/Apache_NiFi-728E9B?style=flat-square)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=apache,spark,docker,linux,postgres&theme=dark"/>
+**AI & Machine Learning**
 
-**AI / DEVELOPMENT**
+![RAG](https://img.shields.io/badge/RAG-00897B?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FC521F?style=flat-square)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=flat-square)
 
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,git,github,vscode&theme=dark"/>
+**Tools & Infrastructure**
 
-</div>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
 
-<sub>Additional tools: Apache Hadoop · HDFS · Hive · NiFi · Airflow · ChromaDB · Sentence Transformers · Streamlit · Oracle · ODI</sub>
-
----
-
-## `05` — GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=FatimaAyachi&show_icons=true&hide_border=true&bg_color=050816&title_color=67E8F9&icon_color=818CF8&text_color=CBD5E1"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FatimaAyachi&layout=compact&hide_border=true&bg_color=050816&title_color=67E8F9&text_color=CBD5E1"/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=FatimaAyachi&hide_border=true&background=050816&ring=67E8F9&fire=818CF8&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=94A3B8"/>
-
-</div>
-
----
-
-## `06` — BEYOND THE CODE
+## 05. Engineering Principles
 
 ```python
-class Fatima:
-    direction = "Engineering intelligent systems"
-
+class EngineeringMindset:
     principles = [
         "Understand before implementing",
         "Build before claiming",
@@ -251,14 +143,20 @@ class Fatima:
         "Research continuously",
         "Engineer for reliability"
     ]
+
+    direction = [
+        "Data Engineering",
+        "AI Engineering",
+        "MLOps"
+    ]
 ```
+
+---
 
 <div align="center">
 
-<br/>
+**BUILD · EXPERIMENT · ENGINEER**
 
-**NOT JUST USING TECHNOLOGY. UNDERSTANDING HOW TO ENGINEER IT.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,55:101B35,100:050816&height=110&section=footer"/>
+*Understanding systems is the first step toward building better ones.*
 
 </div>
